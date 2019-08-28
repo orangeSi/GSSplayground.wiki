@@ -14,7 +14,16 @@ genome base or <br>
 genome synteny or <br>
 <b>anything which has genome coordinate</b><br>
 maybe both can be called GenomeFeatures, although them may have <b>different width/height</b> or <b>different position(in horizontal or vertical)</b>.<br>
-- So if I want to plot above all, I first wrote a tiny universal GenomeFeatures plot engine. 
-- Once the tiny engine is ready, then I can define the above all features by setting different attribution of feature_id.
-example: 
+- So if I want to plot above all, I first wrote a tiny universal GenomeFeatures plot engine(input file of engine is GFF3 which is general format). <br>
+ Once the tiny engine is ready, then I can define the above all features by setting different attributions:<br>
+feature_color<br>
+feature_shape<br>
+feature_order<br>
+feature_opacity<br>
+feature_label<br>
+feature_height_ratio <br>
+feature_shift_y <br>
+...
+
+
 

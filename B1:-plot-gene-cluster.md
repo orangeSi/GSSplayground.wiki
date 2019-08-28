@@ -72,3 +72,13 @@ output is:
 
 ## so now you get three files: out1.html/out1.notitle.svg/not1.svg
 ```
+
+#### except feature_color, other atribution is ?
+```
+$echo -e "gene1\tfeature_color\tblue" >myfeature_setting.txt
+$echo -e "gene3\tfeature_color\tblack" >>myfeature_setting.txt
+$echo -e "gene2\tfeature_color\tgreen" >>myfeature_setting.txt
+$echo -e "gene2\tfeature_label\tgreen" >>myfeature_setting.txt
+
+$sh ClustersPloter.sh mytrack.list out1 ./ mymain.conf
+```

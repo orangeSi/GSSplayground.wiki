@@ -23,7 +23,8 @@ feature_opacity<br>
 feature_label<br>
 feature_height_ratio <br>
 feature_shift_y <br>
-...
+...<br>
+Let's start the journey from  [plot-gene-cluster](https://github.com/orangeSi/ClustersPloter/wiki/B1:-plot-gene-cluster)
 
 
 

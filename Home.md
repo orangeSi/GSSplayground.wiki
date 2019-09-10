@@ -4,7 +4,7 @@
 
 <br>
 
-# Why I wrote ClustersPloter ?
+# Why wrote ClustersPloter ?
 - Maybe this repository should be named genome_features_ploter, but I don't want to rename it yet, just because I firstly wrote it to plot gene clusters.<br>
 - Gene/ncRNA/other genome components or <br>
 read mapping or <br>
